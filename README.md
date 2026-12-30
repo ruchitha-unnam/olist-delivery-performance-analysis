@@ -20,6 +20,7 @@ How often are orders delivered later than promised, where does it happen, and do
 ## Dashboard
 ![Delivery Performance](images/page_1.png)
 ![Customer Satisfaction](images/page_2.png)
+[PDF version of the dashboard](powerbi/olist_dashboard.pdf)
 
 ## Data quality notes
 - 99,441 unique orders; 96,478 delivered, of which 8 have no delivery date.
@@ -32,7 +33,7 @@ How often are orders delivered later than promised, where does it happen, and do
 - data/: 5 source CSV files
 - excel/: olist_orders_analysis.xlsx
 - sql/: 01-08 query files, findings.md
-- powerbi/: olist_dashboard.pbix
+- powerbi/: olist_dashboard.pbit (template, no data), olist_dashboard.pdf
 - images/: dashboard screenshots
 
 ## Dataset
@@ -41,4 +42,4 @@ Brazilian E-Commerce Public Dataset by Olist: https://www.kaggle.com/datasets/ol
 ## How to reproduce
 1. Download the dataset from the link above, load the 5 CSV files into MySQL (database olist_db), then run the sql files in order.
 2. Open excel/olist_orders_analysis.xlsx for the cleaned orders data and pivots.
-3. Open powerbi/olist_dashboard.pbix (data is loaded from the CSV files).
+3. Open powerbi/olist_dashboard.pbit in Power BI Desktop and connect it to the MySQL database olist_db.
